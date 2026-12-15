@@ -36,12 +36,12 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
 
 ## Alta
 
-- [ ] **Revisión del euskera por un hablante nativo.** Incluye los textos nuevos del 15/12/2026: antetítulo «Irungo aholkularitza (Gipuzkoa)», título «Zuzen Kontuak · Irungo aholkularitza» y mensaje de WhatsApp «Kaixo, webgunetik idazten dizuet.». En `eu/legala.html`, propuestas de la segunda revisión:
+- [ ] **Revisión del euskera por un hablante nativo.** Todos los textos, párrafo a párrafo en castellano y euskera, están en el documento «Textos de la web de Zuzen Kontuak para revisión» (https://claude.ai/artifact/NbPKqkn1R2HfyMX13L7Bwj). Incluye los textos nuevos del 15/12/2026: antetítulo «Irungo aholkularitza (Gipuzkoa)», título «Zuzen Kontuak · Irungo aholkularitza» y mensaje de WhatsApp «Kaixo, webgunetik idazten dizuet.». En `eu/legala.html`, propuestas de la segunda revisión:
   - «Pribatutasuna», primera frase: «…ez du cookierik erabiltzen, eta guk ez dugu haren bidez datu pertsonalik biltzen.» (antes: «…ez du cookierik erabiltzen eta ez du datu pertsonalik biltzen.»).
   - «Hartzaileak», frase nueva: «Posta elektronikorako Gmail erabiltzen dugu, Googleren zerbitzu bat.».
   - Fila nueva «Nazioarteko transferentziak»: «Google, Meta eta GitHub Estatu Batuetan daude; beraz, datu batzuk Europar Batasunetik kanpo trata daitezke, Datuak Babesteko Erregelamendu Orokorrak aurreikusitako bermeekin.».
 
-- [ ] **Revisión legal de la privacidad.** Que quien os asesore en protección de datos revise los cambios del 15/12/2026 en `legal.html` (Gmail en «Destinatarios» y la fila «Transferencias internacionales»). Al pasar a info@zuzenkontuak.com, cambiar también la mención a Gmail si el correo deja de estar en Google.
+- [ ] **Revisión legal de la privacidad.** Que quien os asesore en protección de datos revise los cambios del 15/12/2026 en `legal.html` (Gmail en «Destinatarios» y la fila «Transferencias internacionales»). Si algún día cambia el correo de contacto, revisar también la mención a Gmail.
 
 - [ ] **«Quiénes somos» con personas.** Ahora es una sola frase. Hay que poner quién atiende cada teléfono, la experiencia y el horario. Si se publica una dirección, que sea solo la de una oficina abierta al público. Faltan los datos de los socios (ver abajo).
 
@@ -57,7 +57,7 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
   </div>
   ```
 
-- [ ] **Dominio y correo propios.** Conectar zuzenkontuak.com a GitHub Pages y, cuando funcione el reenvío de info@zuzenkontuak.com, cambiar `zuzenkontuak@gmail.com` en las cuatro páginas.
+- [ ] **Dominio propio.** Conectar zuzenkontuak.com a GitHub Pages. El correo de contacto sigue siendo `zuzenkontuak@gmail.com` (decisión del 14/12/2026); el reenvío de info@zuzenkontuak.com es opcional y no está previsto, así que no hay que cambiar el correo en las páginas.
 
 ## Media
 
