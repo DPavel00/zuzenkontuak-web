@@ -14,11 +14,11 @@
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:100%/1.55 Overpass,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em;color:var(--head);text-wrap:balance}
-h1{font-size:clamp(30px,3.8vw,44px)}
-h2{font-size:clamp(24px,2.6vw,32px)}
-h3{font-size:clamp(19px,1.8vw,22px);line-height:1.25;margin-top:1.6em}
+h1{font-size:clamp(1.875rem,3.8vw,2.75rem)}
+h2{font-size:clamp(1.5rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1875rem,1.8vw,1.375rem);line-height:1.25;margin-top:1.6em}
 p{max-width:65ch;margin:0 0 1em}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
@@ -27,9 +27,11 @@ img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1240px;margin-inline:auto}
 
 /* Cabecera y portada: siempre sobre azul marino */
-.hero{background:var(--hero);color:#fff;padding-top:0}
+.hero{background:var(--hero);color:#fff;padding-top:0;display:flow-root} /* flow-root: el margen de .grid no se sale de la sección */
 .hero h1{color:#fff}
 .hero a:focus-visible,.admin a:focus-visible,.foot a:focus-visible{outline-color:#fff}
+.hero .card a:focus-visible{outline-color:var(--blue)} /* las tarjetas son blancas: el foco blanco no se veía */
+.head{padding-bottom:0} /* cabecera con solo la barra superior */
 .top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;max-width:1240px;margin-inline:auto;padding-block:14px}
 .brand{display:block;padding:4px 0}
 .brand img{height:clamp(52px,6vw,68px);width:auto}
@@ -39,12 +41,12 @@ img{max-width:100%;height:auto;display:block}
 .hero .grid{display:grid;gap:clamp(24px,4vw,56px);align-items:center;grid-template-columns:minmax(0,1fr);margin-top:clamp(8px,2vw,24px)}
 @media(min-width:880px){.hero .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
 .eyebrow{font-weight:600;color:#b4cbe6;margin:0 0 .75em}
-.lead{font-size:18px;max-width:48ch;color:#dfe8f4}
+.lead{font-size:1.125rem;max-width:48ch;color:#dfe8f4}
 .pic img{border-radius:18px;width:100%}
 .cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:24px}
 .card{background:var(--card);color:var(--ink);border-radius:14px;padding:16px 18px 18px}
 .card b{display:block;font-weight:600;color:var(--soft)}
-.tel{display:block;font-size:30px;font-weight:700;margin:2px 0 12px;white-space:nowrap;text-decoration:none}
+.tel{display:block;font-size:1.875rem;font-weight:700;margin:2px 0 12px;white-space:nowrap;text-decoration:none}
 .card .tel{color:var(--head)}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:2px 18px 0;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--head);color:var(--head)}
@@ -54,23 +56,25 @@ img{max-width:100%;height:auto;display:block}
 .two{display:grid;gap:clamp(20px,4vw,64px);grid-template-columns:minmax(0,1fr)}
 @media(min-width:880px){.two{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
 .list{list-style:none;margin:0;padding:0;border-top:2px solid var(--head)}
-.list li{padding:14px 0 12px;border-bottom:1px solid var(--rule);font-size:17px}
+.list li{padding:14px 0 12px;border-bottom:1px solid var(--rule);font-size:1.0625rem}
 .note{color:var(--soft)}
 .alt{background:var(--tint)}
 .steps{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
 .steps li{position:relative;padding:16px 16px 14px 62px;background:var(--card);border-radius:14px}
 .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--blue);color:var(--onblue);font-weight:700;display:grid;place-items:center;padding-top:2px}
 .steps strong{display:block;color:var(--head)}
+@media(max-width:1023px){.steps{grid-template-columns:minmax(0,1fr)}} /* en tableta, tres columnas quedaban demasiado estrechas */
 .pay{font-weight:600;color:#155f99}
 .admin{background:var(--band);color:#fff}
 .admin h2{color:#fff}
-.admin .tel{font-size:clamp(30px,4vw,44px)}
+.admin .tel{font-size:clamp(1.875rem,4vw,2.75rem)}
 .admin .btn{border-color:#fff;color:#fff}
 .admin .btn.fill{background:#fff;border-color:#fff;color:#1c3762}
 .contact{list-style:none;margin:0;padding:0;border-top:2px solid var(--head)}
 .contact li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:14px 0 12px;border-bottom:1px solid var(--rule)}
 .contact span{color:var(--soft)}
-.contact a{font-weight:600}
+.contact a{font-weight:600;white-space:nowrap}
+.contact + .note{margin-top:12px}
 
 /* Pie */
 .foot{background:var(--deep);color:#fff;padding-block:24px}
@@ -87,8 +91,9 @@ img{max-width:100%;height:auto;display:block}
 .top nav a:not(.lang):hover,.foot a:hover{text-decoration:underline;text-underline-offset:4px}
 .top nav a.lang:hover{background:#fff;color:#1c3762}
 
-/* Móvil: cabecera en una sola fila, solo logo (lleva a la portada) e idioma */
-@media (max-width:640px){
+/* Móvil: cabecera en una sola fila, solo logo (lleva a la portada) e idioma.
+   Corte en 720 px: entre 641 y 720 el menú en euskera bajaba a una segunda línea */
+@media (max-width:720px){
   .top{flex-wrap:nowrap;padding-block:10px}
   .brand img{height:44px}
   .top nav a:not(.lang){display:none}
@@ -98,7 +103,19 @@ img{max-width:100%;height:auto;display:block}
 
 /* Página legal */
 .doc{max-width:780px}
-.doc h2{font-size:clamp(24px,3vw,30px);margin-top:1.4em}
+.doc h2{font-size:clamp(1.5rem,3vw,1.875rem);margin-top:1.4em}
 .data{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 16px;margin:0 0 1em}
 .data dt{font-weight:600}.data dd{margin:0}
 @media(max-width:520px){.data{grid-template-columns:minmax(0,1fr);gap:0}.data dd{margin-bottom:10px}}
+
+/* Impresión: el navegador quita los fondos, así que el texto blanco desaparecería */
+@media print{
+  .top,.foot,.btns,.pic{display:none}
+  .hero,.admin,.alt{background:none;color:var(--ink)}
+  .hero h1,.admin h2{color:var(--head)}
+  .eyebrow,.lead{color:var(--ink)}
+  .band{padding-block:12px}
+  .card{border:1px solid var(--rule)}
+  .steps li{border:1px solid var(--rule)}
+  .steps li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

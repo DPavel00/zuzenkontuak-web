@@ -16,9 +16,32 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
 - [x] Pie: coma en lugar de «·» (en Overpass sale mal espaciado) y menos relleno.
 - [x] Enlaces de WhatsApp con mensaje predefinido, para saber qué contactos llegan desde la web.
 
+## Hecho el 15/12/2026 (segunda revisión)
+
+- [x] Foco del teclado visible en las tarjetas de la portada (antes era blanco sobre blanco).
+- [x] «Cómo trabajamos» en una sola columna por debajo de 1024 px.
+- [x] Tamaños de letra en rem: respetan el tamaño de letra que cada persona elige en su navegador.
+- [x] El bloque azul de la portada (H1, texto y teléfonos) pasa de `<header>` a `<main>`. Nueva clase `.head` para la cabecera con solo la barra superior.
+- [x] Privacidad: aclarado que no recogemos datos a través de la web; añadido Gmail (Google) en «Destinatarios» y una fila de transferencias internacionales.
+- [x] «ITE» desarrollada en castellano: «ITE (Inspección Técnica de Edificios)».
+- [x] El número de las tarjetas de la portada es texto, no enlace: el botón «Llamar» ya lleva al mismo sitio.
+- [x] Enlaces internos a `./`, `eu/` y `../` en lugar de `index.html`.
+- [x] Menú de móvil hasta 720 px (entre 641 y 720 el menú en euskera bajaba a otra línea).
+- [x] Espacio entre la lista de contacto y la nota de debajo.
+- [x] Precarga de las fuentes 400 y 700.
+- [x] Estilos de impresión.
+- [x] Teléfonos y correo de la lista de contacto sin cortes de línea.
+- [x] Espacio entre el título y el texto de cada paso (el texto plano salía «casoRevisamos»).
+- [x] Meta description en castellano más corta (de 163 a 144 caracteres).
+
 ## Alta
 
-- [ ] **Revisión del euskera por un hablante nativo.** Incluye los textos nuevos del 15/12/2026: antetítulo «Irungo aholkularitza (Gipuzkoa)», título «Zuzen Kontuak · Irungo aholkularitza» y mensaje de WhatsApp «Kaixo, webgunetik idazten dizuet.».
+- [ ] **Revisión del euskera por un hablante nativo.** Incluye los textos nuevos del 15/12/2026: antetítulo «Irungo aholkularitza (Gipuzkoa)», título «Zuzen Kontuak · Irungo aholkularitza» y mensaje de WhatsApp «Kaixo, webgunetik idazten dizuet.». En `eu/legala.html`, propuestas de la segunda revisión:
+  - «Pribatutasuna», primera frase: «…ez du cookierik erabiltzen, eta guk ez dugu haren bidez datu pertsonalik biltzen.» (antes: «…ez du cookierik erabiltzen eta ez du datu pertsonalik biltzen.»).
+  - «Hartzaileak», frase nueva: «Posta elektronikorako Gmail erabiltzen dugu, Googleren zerbitzu bat.».
+  - Fila nueva «Nazioarteko transferentziak»: «Google, Meta eta GitHub Estatu Batuetan daude; beraz, datu batzuk Europar Batasunetik kanpo trata daitezke, Datuak Babesteko Erregelamendu Orokorrak aurreikusitako bermeekin.».
+
+- [ ] **Revisión legal de la privacidad.** Que quien os asesore en protección de datos revise los cambios del 15/12/2026 en `legal.html` (Gmail en «Destinatarios» y la fila «Transferencias internacionales»). Al pasar a info@zuzenkontuak.com, cambiar también la mención a Gmail si el correo deja de estar en Google.
 
 - [ ] **«Quiénes somos» con personas.** Ahora es una sola frase. Hay que poner quién atiende cada teléfono, la experiencia y el horario. Si se publica una dirección, que sea solo la de una oficina abierta al público. Faltan los datos de los socios (ver abajo).
 
@@ -102,7 +125,7 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
   </html>
   ```
 
-- [ ] Pasar a `site.css` los estilos inline de `legal.html` y `eu/legala.html` (`style="padding-bottom:0"` y `style="margin-inline:auto"`; este último sobra, porque `.wrap` ya centra).
+- [x] Pasar a `site.css` los estilos inline de `legal.html` y `eu/legala.html`: ahora la cabecera usa la clase `.head` y se quita el `margin-inline:auto` sobrante (15/12/2026).
 - [ ] Reescribir `site.css` con una propiedad por línea, para que se lea mejor y los cambios se vean claros en GitHub.
 - [ ] Cambiar el `<b>` de las tarjetas por `<p class="label">` y ajustar `.card b` en el CSS.
 - [ ] `logo.svg` no se usa en ninguna página: servirá para hacer `og.png`; después, borrarlo.
