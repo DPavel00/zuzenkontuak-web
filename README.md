@@ -1,0 +1,17 @@
+# Web de Zuzen Kontuak
+
+Web estática de zuzenkontuak.com, publicada con GitHub Pages.
+
+## Archivos
+
+- `index.html`: portada en castellano.
+- `eu/index.html`: portada en euskera.
+- `legal.html` y `eu/legala.html`: aviso legal y privacidad.
+- `site.css`: estilos comunes.
+- `portada.svg`: ilustración de la portada.
+- `fonts/`: tipografía Overpass (licencia SIL Open Font License 1.1), alojada aquí para no cargar nada de servidores externos.
+
+## Notas
+
+- La web no usa cookies, formularios ni analítica. Si se añade algo de eso, hay que actualizar el aviso legal y la privacidad.
+- Cualquier cambio de texto hay que hacerlo en las dos versiones (castellano y euskera).
