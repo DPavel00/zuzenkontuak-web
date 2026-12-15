@@ -2,18 +2,23 @@
    Colores del kit de marca: #1c3762 (texto del logo), #00032e (barra oscura), #1a72b7 (azul) */
 @font-face{font-family:Overpass;font-weight:400;font-display:swap;src:url(fonts/overpass-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Overpass;font-weight:600;font-display:swap;src:url(fonts/overpass-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:Overpass;font-weight:800;font-display:swap;src:url(fonts/overpass-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Overpass;font-weight:700;font-display:swap;src:url(fonts/overpass-latin-700-normal.woff2) format("woff2")}
 
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1428);--ink:light-dark(#0e1a33,#e6edf7);--head:light-dark(#1c3762,#f1f5fb);--hero:light-dark(#1c3762,#0f2142);--deep:light-dark(#00032e,#00021a);--blue:light-dark(#1a72b7,#5aa6e8);--band:light-dark(#1a72b7,#164f82);--tint:light-dark(#eaf2fa,#0f1d38);--card:light-dark(#fff,#15284c);--rule:light-dark(#1c376233,#e6edf733);--soft:light-dark(#1c3762cc,#e6edf7c4);--onblue:light-dark(#fff,#00032e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Solo modo claro, con colores fijos: light-dark() deja la página en blanco en navegadores anteriores a Safari 17.5 / Chrome 123 / Firefox 120 */
+:root{
+  color-scheme:light;
+  --bg:#fff; --ink:#0e1a33; --head:#1c3762; --hero:#1c3762; --deep:#00032e;
+  --blue:#1a72b7; --band:#1a72b7; --tint:#eaf2fa; --card:#fff;
+  --rule:#1c376233; --soft:#1c3762cc; --onblue:#fff;
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .5em;color:var(--head)}
-h1{font-size:clamp(32px,4.6vw,52px)}
-h2{font-size:clamp(28px,3.4vw,40px)}
-h3{font-size:20px;line-height:1.2;margin-top:1.6em}
+h1,h2,h3{font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em;color:var(--head);text-wrap:balance}
+h1{font-size:clamp(30px,3.8vw,44px)}
+h2{font-size:clamp(24px,2.6vw,32px)}
+h3{font-size:clamp(19px,1.8vw,22px);line-height:1.25;margin-top:1.6em}
 p{max-width:65ch;margin:0 0 1em}
 a{color:inherit}
 a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
@@ -33,12 +38,13 @@ img{max-width:100%;height:auto;display:block}
 .top nav a.lang{border:2px solid #fff;border-radius:999px;padding:6px 14px}
 .hero .grid{display:grid;gap:clamp(24px,4vw,56px);align-items:center;grid-template-columns:minmax(0,1fr);margin-top:clamp(8px,2vw,24px)}
 @media(min-width:880px){.hero .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.eyebrow{font-weight:600;color:#b4cbe6;margin:0 0 .75em}
 .lead{font-size:18px;max-width:48ch;color:#dfe8f4}
 .pic img{border-radius:18px;width:100%}
 .cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:24px}
 .card{background:var(--card);color:var(--ink);border-radius:14px;padding:16px 18px 18px}
 .card b{display:block;font-weight:600;color:var(--soft)}
-.tel{display:block;font-size:30px;font-weight:800;margin:2px 0 12px;white-space:nowrap;text-decoration:none}
+.tel{display:block;font-size:30px;font-weight:700;margin:2px 0 12px;white-space:nowrap;text-decoration:none}
 .card .tel{color:var(--head)}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:2px 18px 0;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--head);color:var(--head)}
@@ -53,9 +59,9 @@ img{max-width:100%;height:auto;display:block}
 .alt{background:var(--tint)}
 .steps{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
 .steps li{position:relative;padding:16px 16px 14px 62px;background:var(--card);border-radius:14px}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--blue);color:var(--onblue);font-weight:800;display:grid;place-items:center;padding-top:2px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--blue);color:var(--onblue);font-weight:700;display:grid;place-items:center;padding-top:2px}
 .steps strong{display:block;color:var(--head)}
-.pay{font-weight:600;color:var(--blue)}
+.pay{font-weight:600;color:#155f99}
 .admin{background:var(--band);color:#fff}
 .admin h2{color:#fff}
 .admin .tel{font-size:clamp(30px,4vw,44px)}
@@ -67,10 +73,28 @@ img{max-width:100%;height:auto;display:block}
 .contact a{font-weight:600}
 
 /* Pie */
-.foot{background:var(--deep);color:#fff}
+.foot{background:var(--deep);color:#fff;padding-block:24px}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center}
 .foot nav{display:flex;flex-wrap:wrap;gap:4px 20px}
 .foot a{padding:10px 0;display:inline-block}
+
+/* Estados hover */
+.btn{transition:background-color .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--head);border-color:var(--head);color:#fff}
+.btn.fill:hover{background:var(--head);border-color:var(--head)}
+.admin .btn:hover{background:#fff;color:#1c3762}
+.admin .btn.fill:hover{background:#dfe8f4;border-color:#dfe8f4}
+.top nav a:not(.lang):hover,.foot a:hover{text-decoration:underline;text-underline-offset:4px}
+.top nav a.lang:hover{background:#fff;color:#1c3762}
+
+/* Móvil: cabecera en una sola fila, solo logo (lleva a la portada) e idioma */
+@media (max-width:640px){
+  .top{flex-wrap:nowrap;padding-block:10px}
+  .brand img{height:44px}
+  .top nav a:not(.lang){display:none}
+}
+/* La ilustración, solo en pantallas anchas */
+@media (max-width:879px){.pic{display:none}}
 
 /* Página legal */
 .doc{max-width:780px}
