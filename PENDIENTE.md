@@ -77,7 +77,7 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
   ```
   En `eu/index.html`, lo mismo con los textos en euskera, `og:url` y `canonical` a `https://zuzenkontuak.com/eu/`, `og:locale` `eu_ES` y `href="../apple-touch-icon.png"`.
 
-- [ ] **Ilustración de portada.** Es genérica y lo más llamativo de la pantalla. Sustituirla por una foto real (equipo, oficina o un edificio rehabilitado con permiso de uso) o quitarla.
+- [x] **Ilustración de portada.** Quitada el 15/12/2026; los teléfonos pasan a la columna derecha de la portada. Si más adelante hay fotos reales (equipo, oficina o un edificio rehabilitado con permiso de uso), se pueden poner una por apartado.
 
 - [ ] **Bloques de teléfono repetidos.** El 677 172 186 con «Llamar/WhatsApp» sale tres veces en la portada. La banda de administradores tiene la columna derecha casi vacía. Opción: convertirla en un recuadro dentro de «Comunidades», con una frase y un botón.
 
