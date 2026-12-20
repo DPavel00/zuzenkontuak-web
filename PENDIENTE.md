@@ -36,6 +36,11 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
 
 ## Alta
 
+- [ ] **Volver a mostrar el euskera (oculto desde el 20/12/2026).** Se ocultó para conectar el dominio sin esperar a la revisión. Las páginas `eu/` siguen en el repositorio, pero no están enlazadas y `eu/index.html` lleva `noindex`. Para mostrarlo, cuando el euskera esté revisado:
+  - `index.html`: sustituir los dos comentarios «Euskera oculto…» por `<a class="lang" href="eu/" hreflang="eu" lang="eu">Euskaraz</a>` (cabecera) y `<a href="eu/" hreflang="eu" lang="eu">Euskaraz</a>` (pie), y volver a poner en `<head>` `<link rel="alternate" hreflang="es" href="https://zuzenkontuak.com/">` y `<link rel="alternate" hreflang="eu" href="https://zuzenkontuak.com/eu/">`.
+  - `legal.html`: sustituir los dos comentarios por `<a class="lang" href="eu/legala.html" hreflang="eu" lang="eu">Euskaraz</a>` y `<a href="eu/legala.html" hreflang="eu" lang="eu">Euskaraz</a>`.
+  - `eu/index.html`: quitar `<meta name="robots" content="noindex">` y volver a poner los dos `<link rel="alternate">`.
+
 - [ ] **Revisión del euskera por un hablante nativo.** Todos los textos, párrafo a párrafo en castellano y euskera, están en el documento «Textos de la web de Zuzen Kontuak para revisión» (https://claude.ai/artifact/NbPKqkn1R2HfyMX13L7Bwj). Incluye los textos nuevos del 15/12/2026: antetítulo «Irungo aholkularitza (Gipuzkoa)», título «Zuzen Kontuak · Irungo aholkularitza» y mensaje de WhatsApp «Kaixo, webgunetik idazten dizuet.». En `eu/legala.html`, propuestas de la segunda revisión:
   - «Pribatutasuna», primera frase: «…ez du cookierik erabiltzen, eta guk ez dugu haren bidez datu pertsonalik biltzen.» (antes: «…ez du cookierik erabiltzen eta ez du datu pertsonalik biltzen.»).
   - «Hartzaileak», frase nueva: «Posta elektronikorako Gmail erabiltzen dugu, Googleren zerbitzu bat.».
