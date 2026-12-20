@@ -62,7 +62,7 @@ Lista de trabajo a partir de la auditoría del 15/12/2026. Ordenada por impacto.
   </div>
   ```
 
-- [ ] **Dominio propio.** Conectar zuzenkontuak.com a GitHub Pages. El correo de contacto sigue siendo `zuzenkontuak@gmail.com` (decisión del 14/12/2026); el reenvío de info@zuzenkontuak.com es opcional y no está previsto, así que no hay que cambiar el correo en las páginas.
+- [x] **Dominio propio.** Hecho el 20/12/2026: zuzenkontuak.com conectado a GitHub Pages (registros A y CNAME www en Squarespace), certificado emitido y «Enforce HTTPS» activado. El correo de contacto sigue siendo `zuzenkontuak@gmail.com` (decisión del 14/12/2026); el reenvío de info@zuzenkontuak.com es opcional y no está previsto, así que no hay que cambiar el correo en las páginas.
 
 ## Media
 
